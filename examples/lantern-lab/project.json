@@ -1,0 +1,19 @@
+{
+  "title":"月渡三灯",
+  "sources":["main.snapx"],
+  "targets":[
+    {"name":"Stage","costumes":[{"name":"月渡","file":"assets/river.svg","rotationCenterX":240,"rotationCenterY":180}]},
+    {"name":"左灯","costumes":[
+      {"name":"明","file":"assets/lit.svg","rotationCenterX":64,"rotationCenterY":80},
+      {"name":"暗","file":"assets/dim.svg","rotationCenterX":64,"rotationCenterY":80}]},
+    {"name":"中灯","costumes":[
+      {"name":"暗","file":"assets/dim.svg","rotationCenterX":64,"rotationCenterY":80},
+      {"name":"明","file":"assets/lit.svg","rotationCenterX":64,"rotationCenterY":80}]},
+    {"name":"右灯","costumes":[
+      {"name":"明","file":"assets/lit.svg","rotationCenterX":64,"rotationCenterY":80},
+      {"name":"暗","file":"assets/dim.svg","rotationCenterX":64,"rotationCenterY":80}]},
+    {"name":"渡舟","costumes":[
+      {"name":"寻灯","file":"assets/boat.svg","rotationCenterX":42,"rotationCenterY":18},
+      {"name":"抵岸","file":"assets/win.svg","rotationCenterX":150,"rotationCenterY":18}]}
+  ]
+}

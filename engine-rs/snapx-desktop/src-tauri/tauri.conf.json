@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tauri-apps/tauri/dev/crates/tauri-config-schema/schema.json",
+  "productName": "SnapX Studio",
+  "version": "0.1.0",
+  "identifier": "com.snapx.studio",
+  "build": {
+    "frontendDist": "../../../snapx-web"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "SnapX Studio - 高保真 Scratch 3.0 双模图形化 & 中文 DSL 开发环境",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 1024,
+        "minHeight": 700,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

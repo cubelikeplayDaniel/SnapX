@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101633"/><stop offset=".63" stop-color="#39878b"/><stop offset="1" stop-color="#f5bc84"/></linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#206072"/><stop offset="1" stop-color="#09172f"/></linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H480V243H0Z"/>
+ <circle cx="407" cy="47" r="26" fill="#ffedb8"/>
+ <path stroke="#83c6bd" stroke-linecap="round" d="M367 57h45m-22 4h72M20 69h74m-55-5h31"/>
+ <path fill="#ffe4a4" d="M140 25l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM340 25l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM32 107l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM304 103l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+ <text x="240" y="43" text-anchor="middle" fill="#ffe9b4" font-family="serif" font-size="26" font-weight="bold">月 渡 三 灯</text>
+ <path fill="#316478" d="M0 151L38 132 92 184 172 127 231 184 287 149 333 179 420 110 480 147V233H0Z"/>
+ <path fill="#194059" d="M0 165L64 192 95 174 180 208 276 178 322 201 431 148 480 166V243H0Z"/>
+ <path fill="#102945" d="M0 190Q110 232 190 216T354 212L480 179V238H0Z"/>
+ <path fill="url(#lake)" d="M0 227H480V360H0Z"/>
+ <path stroke="#6abbba" opacity=".55" stroke-linecap="round" d="M0 228h480M12 238h64m65 4h61m72-6h54m66 5h80M12 264h32m130-6h20m106 19h22m89-13h54M3 294h77m64 4h42m88-7h65m48 4h90"/>
+ <path stroke="#efc787" stroke-width="2" d="M387 232h40m-35 5h30m-22 5h12m-20 5h30m-20 6h9"/>
+ <path fill="none" stroke="#edbb78" stroke-width="2" d="M-5 55Q108 119 240 90Q372 119 485 55"/>
+ <path fill="#0d1c36" d="M0 309H480V360H0Z"/>
+ <path stroke="#b99262" d="M24 309h432"/>
+ <text x="240" y="339" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#ffedcd">← → 选灯　 空格翻转本灯和相邻灯　 三灯齐亮</text>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "title":"极地送电",
+  "sources":["main.snapx"],
+  "targets":[
+    {"name":"Stage","costumes":[{"name":"极光冰峡","file":"fjord.svg","rotationCenterX":240,"rotationCenterY":180}]},
+    {"name":"北辰站","layerOrder":1,"costumes":[
+      {"name":"停电","file":"outpost.svg","rotationCenterX":40,"rotationCenterY":40},
+      {"name":"通电","file":"beacon.svg","rotationCenterX":40,"rotationCenterY":40}]},
+    {"name":"电芯","layerOrder":2,"costumes":[{"name":"蓄电罐","file":"cell.svg","rotationCenterX":32,"rotationCenterY":32}]},
+    {"name":"雪橇号","layerOrder":3,"costumes":[{"name":"履带车","file":"rover.svg","rotationCenterX":32,"rotationCenterY":32}]}
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "满载后重启，校准列表不得累积",
+    "steps": [
+      {"ticks":20},
+      {"expect":{"@stage":{"var:载重":12,"var:读数":24,"visible:var:载重":true,"visible:var:读数":true,"visible:list:校准":false},"游标":{"x":108,"y":-18}}},
+      {"key":"space"},{"ticks":10},
+      {"key":"space"},{"ticks":10},
+      {"key":"space"},{"ticks":10},
+      {"key":"space"},{"ticks":10},
+      {"expect":{"@stage":{"var:载重":15,"var:读数":30,"visible:var:读数":true},"游标":{"x":180}}},
+      {"flag":true},{"ticks":20},
+      {"expect":{"@stage":{"var:载重":12,"var:读数":24,"list:校准":["",0,24,30]},"游标":{"x":108,"y":-18}}},
+      {"key":"r"},{"ticks":20},
+      {"expect":{"@stage":{"var:载重":0,"var:读数":0},"游标":{"x":-180}}},
+      {"flag":true},{"ticks":20},
+      {"expect":{"@stage":{"var:载重":12,"var:读数":24,"list:校准":["",0,24,30]},"游标":{"x":108,"y":-18}}}
+    ]
+  }
+]

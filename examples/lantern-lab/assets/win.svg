@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="36" viewBox="0 0 300 36">
+ <path fill="#f87d49" d="M0 6h300l-12 12 12 12H0l12-12Z"/>
+ <path fill="#ffebaa" stroke="#fff9d2" d="M24 2h252l-9 16 9 16H24l9-16Z"/>
+ <path fill="#a44530" d="M48 8l6 10-6 10-6-10zM252 8l6 10-6 10-6-10z"/>
+ <text x="150" y="24" font-family="serif" font-size="17" font-weight="bold" fill="#77283a" text-anchor="middle">三灯齐明 · 渡舟抵岸</text>
+</svg>

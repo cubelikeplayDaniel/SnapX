@@ -1,0 +1,41 @@
+{
+  "title": "潮汐拾光",
+  "sources": [
+    "main.snapx"
+  ],
+  "targets": [
+    {
+      "name": "Stage",
+      "costumes": [
+        {
+          "name": "泊湾",
+          "file": "泊湾.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "name": "小艇",
+      "costumes": [
+        {
+          "name": "航行",
+          "file": "航行.svg",
+          "rotationCenterX": 32,
+          "rotationCenterY": 15
+        }
+      ]
+    },
+    {
+      "name": "星币",
+      "costumes": [
+        {
+          "name": "金星",
+          "file": "金星.svg",
+          "rotationCenterX": 10,
+          "rotationCenterY": 10
+        }
+      ]
+    }
+  ]
+}

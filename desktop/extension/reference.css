@@ -1,0 +1,270 @@
+.sx-reference,
+.sx-reference-text,
+.sx-palette-slot {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: var(--theia-foreground);
+  background: var(--theia-sideBar-background);
+}
+.sx-reference-text,
+.sx-palette-slot {
+  flex: 1;
+}
+.sx-reference-text {
+  padding: 8px;
+  gap: 9px;
+}
+.sx-reference:not(.sx-graphical) .sx-palette-slot,
+.sx-graphical .sx-reference-text {
+  display: none;
+}
+.sx-reference .theia-input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 29px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.sx-catalog {
+  min-height: 0;
+  overflow: auto;
+  flex: 1;
+}
+.sx-catalog summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 6px;
+  cursor: pointer;
+  user-select: none;
+  list-style: none;
+  line-height: 18px;
+  border-radius: 4px;
+}
+.sx-catalog summary::before {
+  content: ' ';
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  flex: none;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  margin: 0 4px 0 2px;
+  color: var(--theia-descriptionForeground);
+}
+.sx-catalog details[open] > summary::before {
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+.sx-catalog summary:hover {
+  background: var(--theia-list-hoverBackground);
+}
+.sx-catalog > details > summary {
+  font-weight: 500;
+}
+.sx-catalog small {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  color: var(--theia-descriptionForeground);
+}
+.sx-entry {
+  margin-left: 13px;
+  color: var(--theia-sideBar-foreground);
+}
+.sx-entry p,
+.sx-entry code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  margin: 6px;
+}
+.sx-entry code {
+  color: var(--theia-textLink-foreground);
+}
+.sx-entry button {
+  margin: 0 6px 10px;
+}
+/* The toolbox, flyout and its own scrollbar belong to a single native reference view. */
+.sx-graphical .sx-palette-slot {
+  overflow-x: auto;
+}
+.sx-reference .sx-library.injectionDiv {
+  position: relative;
+  flex: 1;
+  min-width: 310px;
+  min-height: 0;
+  overflow: hidden;
+  isolation: isolate;
+  direction: ltr;
+}
+.sx-library .blocklyFlyoutBackground {
+  fill: #282f43 !important;
+  fill-opacity: 1 !important;
+  stroke: none !important;
+}
+.sx-library .blocklyToolboxDiv,
+.sx-library .scratchCategoryMenu {
+  background: #202537 !important;
+  color: #cdd7ee !important;
+  border-color: #3b435d !important;
+}
+.sx-library .blocklyToolboxDiv {
+  top: 0;
+  bottom: 44px;
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+.sx-library .scratchCategoryMenu {
+  padding: 4px 0 !important;
+}
+.sx-library .scratchCategoryMenuItem {
+  border-left: 2px solid transparent;
+  box-sizing: border-box;
+  padding: 7px 0 !important;
+}
+.sx-library .scratchCategoryMenuItem > .scratchCategoryItemBubble {
+  width: 15px !important;
+  height: 15px !important;
+  border: none !important;
+  border-radius: 50%;
+  margin: 0 auto 4px;
+}
+.sx-library .scratchCategoryMenuItemLabel {
+  font:
+    500 11px/15px system-ui,
+    sans-serif;
+}
+.sx-library .scratchCategoryMenuItem.categorySelected {
+  color: #f5f4ff !important;
+  background: #3c4166 !important;
+  border-left-color: #a89bff;
+}
+.sx-library .scratchCategoryMenuItem:not(.categorySelected):hover {
+  color: white !important;
+  background: #323951 !important;
+}
+.sx-library .blocklyFlyoutLabelText {
+  fill: #e9efff !important;
+  font-family: system-ui !important;
+}
+.sx-library .sx-add-extension {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 44px;
+  cursor: pointer;
+  z-index: 50;
+  border: 0;
+  border-top: 1px solid #434c69;
+  background: #363855;
+  color: #d4cbff;
+  font-size: 20px;
+}
+.sx-library .sx-add-extension:hover,
+.sx-library .sx-add-extension:focus-visible {
+  color: white;
+  background: #594fac;
+}
+
+.sx-catalog > details > summary {
+  gap: 6px;
+  padding: 6px;
+}
+.sx-catalog > details > summary .sx-category-dot {
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  flex: none;
+}
+.sx-catalog > details > summary small {
+  font-size: 11px;
+  font-weight: 400;
+}
+.sx-catalog > details[open] > summary {
+  background: var(--theia-list-hoverBackground);
+}
+.sx-reference-text .theia-input {
+  height: 31px;
+  padding-inline: 10px;
+}
+.sx-reference .sx-entry code {
+  display: block;
+  background: var(--theia-editor-background);
+  color: var(--theia-textLink-foreground);
+  border-radius: 4px;
+  padding: 6px;
+}
+.sx-library .blocklyFlyoutLabelText {
+  font-size: 16px !important;
+  font-weight: 600;
+}
+
+.sx-category-dot[data-category='motion'] {
+  background: #4c97ff;
+}
+.sx-category-dot[data-category='looks'] {
+  background: #9966ff;
+}
+.sx-category-dot[data-category='sound'] {
+  background: #cf63cf;
+}
+.sx-category-dot[data-category='events'] {
+  background: #ffbf00;
+}
+.sx-category-dot[data-category='control'] {
+  background: #ffab19;
+}
+.sx-category-dot[data-category='sensing'] {
+  background: #5cb1d6;
+}
+.sx-category-dot[data-category='operators'] {
+  background: #59c059;
+}
+.sx-category-dot[data-category='data'] {
+  background: #ff8c1a;
+}
+.sx-category-dot[data-category='pen'] {
+  background: #0fbd8c;
+}
+.sx-category-dot[data-category='structure'] {
+  background: #aab6d3;
+}
+
+.sx-pinyin-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sx-pinyin-row .theia-select {
+  width: 100%;
+  height: 26px;
+  font-size: 12px;
+}
+.sx-xiaohe-map summary {
+  cursor: pointer;
+  font-size: 11px;
+  color: var(--theia-descriptionForeground);
+  user-select: none;
+}
+.sx-xiaohe-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 6px;
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 4px;
+  background: var(--theia-input-background);
+  font-size: 11px;
+  line-height: 1.4;
+}
+.sx-xiaohe-grid b {
+  color: var(--theia-textLink-foreground);
+  margin-right: 2px;
+}

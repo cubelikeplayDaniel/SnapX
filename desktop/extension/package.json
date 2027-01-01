@@ -1,0 +1,14 @@
+{
+  "name": "@snapx/studio",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@theia/workspace": "1.78.0"
+  },
+  "theiaExtensions": [
+    {
+      "frontend": "frontend-module",
+      "backend": "backend-module"
+    }
+  ]
+}

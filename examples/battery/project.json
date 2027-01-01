@@ -1,0 +1,8 @@
+{
+  "title":"蓄电调度",
+  "sources":["舞台.snapx","调度.snapx"],
+  "targets":[
+    {"name":"Stage","costumes":[{"name":"仪表","file":"仪表.svg","rotationCenterX":240,"rotationCenterY":180}]},
+    {"name":"电量 指针","costumes":[{"name":"标记","file":"标记.svg","rotationCenterX":10,"rotationCenterY":10}]}
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+ <path fill="#b6e7ee" d="M0 0H480V360H0Z"/>
+ <circle cx="369" cy="87" r="35" fill="#fff1ac"/>
+ <path fill="#fffdf0" d="M20 95Q22 81 41 83Q60 52 82 84Q98 80 109 95ZM268 116Q275 101 287 105Q299 80 320 105Q336 101 344 116Z"/>
+ <path fill="#63abb8" d="M0 164V133L35 112L70 133V147H109V127H150V156H350V139H395V101H412V142L445 117L480 142V176H0Z"/>
+ <path fill="#168899" d="M0 161H480V360H0Z"/>
+ <path stroke="#7dded8" stroke-width="3" d="M0 174H76M102 182H156M342 173H438M31 286H91M374 275H458M12 307H47M147 273H177M295 295H363M398 314H434"/>
+ <path fill="#15394c" d="M0 0H480V44H0ZM0 322H480V360H0Z"/>
+ <path stroke="#15394c" stroke-width="5" fill="none" d="M111 202V71H102L65 202M53 89H243V99H53ZM111 71L224 89M111 71L56 89M234 99V142q0 12 7 12t7-7"/>
+ <path fill="#ffd36b" stroke="#15394c" stroke-width="4" d="M85 104H125V132H85Z"/>
+ <path fill="#15394c" d="M0 197H138V257H0ZM342 197H480V257H342ZM193 225H287L320 322H160Z"/>
+ <path stroke="#73949e" stroke-width="7" d="M188 253H292M181 269H299M176 285H304M171 301H309"/>
+ <path fill="#ffce65" d="M0 198H134V241H0Z"/>
+ <path fill="#88efc2" d="M346 198H480V241H346Z"/>
+ <path fill="#15394c" d="M12 220L29 206V215H44V225H29V234ZM468 220L451 206V215H436V225H451V234Z"/>
+ <g font-family="sans-serif" font-weight="bold" text-anchor="middle" fill="#fffbea">
+  <text x="240" y="30" font-size="22">港口分拣</text>
+  <text x="423" y="29" font-size="16">共 3 件</text>
+  <g fill="#15394c" font-size="20"><text x="87" y="227">左码头</text><text x="393" y="227">右码头</text></g>
+  <text x="240" y="348" font-size="17">按左键或右键，送往指定码头</text>
+ </g>
+</svg>

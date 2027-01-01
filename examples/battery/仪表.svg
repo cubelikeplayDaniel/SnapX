@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+  <rect width="480" height="360" fill="#102138"/>
+  <g font-family="sans-serif" text-anchor="middle" fill="#e6f4fa">
+    <text x="240" y="96" font-size="25">蓄电调度</text>
+    <text x="240" y="122" font-size="13" fill="#96bfd4">四时段模拟 · 期末电量</text>
+    <path d="M70 180H410" stroke="#54dcc2" stroke-width="8" stroke-linecap="round"/>
+    <path d="M70 193v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6m34-6v6" stroke="#96bfd4"/>
+    <text x="70" y="220">0</text><text x="240" y="220">5</text><text x="410" y="220">10</text>
+    <text x="240" y="290" font-size="14">空格  增加发电量　 /　 R  恢复原排程</text>
+  </g>
+</svg>

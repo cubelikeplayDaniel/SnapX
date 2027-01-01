@@ -1,0 +1,27 @@
+[
+  {
+    "name": "金额恰好等于门槛时不加奖金，重复改价不累积",
+    "steps": [
+      {"ticks": 20},
+      {"expect": {"@stage":{"record:清单[2].单价":4,"list:明细":[6,27,9],"visible:list:明细":true},"信标":{"x":27,"y":9}}},
+      {"key":"space"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":2,"list:明细":[6,10,9]},"信标":{"x":10,"y":9}}},
+      {"key":"space"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":2,"list:明细":[6,10,9]},"信标":{"x":10,"y":9}}}
+    ]
+  },
+  {
+    "name": "恢复原价后重复结算，再次改价",
+    "every": 5,
+    "steps": [
+      {"ticks":20}, {"key":"space"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":2,"list:明细":[6,10,9]}}},
+      {"key":"r"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":4,"list:明细":[6,27,9]},"信标":{"x":27,"y":9}}},
+      {"broadcast":"结算"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":4,"list:明细":[6,27,9]},"信标":{"x":27,"y":9}}},
+      {"key":"space"}, {"ticks":20},
+      {"expect": {"@stage":{"record:清单[2].单价":2,"list:明细":[6,10,9]},"信标":{"x":10,"y":9}}}
+    ]
+  }
+]

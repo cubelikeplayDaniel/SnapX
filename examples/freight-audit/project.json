@@ -1,0 +1,31 @@
+{
+  "title": "运单核算",
+  "sources": [
+    "舞台.snapx",
+    "信标.snapx"
+  ],
+  "targets": [
+    {
+      "name": "Stage",
+      "costumes": [
+        {
+          "name": "结算轨道",
+          "file": "轨道.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "name": "信标",
+      "costumes": [
+        {
+          "name": "指针",
+          "file": "指针.svg",
+          "rotationCenterX": 9,
+          "rotationCenterY": 0
+        }
+      ]
+    }
+  ]
+}

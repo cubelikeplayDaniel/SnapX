@@ -1,0 +1,26 @@
+[
+  {
+    "name": "连续分拣三件货物",
+    "steps": [
+      {"ticks": 15},
+      {"key": "left"}, {"ticks": 10},
+      {"expect": {"@stage": {"var:得分": 1}}},
+      {"key": "right"}, {"ticks": 10},
+      {"key": "left"}, {"ticks": 10},
+      {"expect": {"@stage": {"var:得分": 3, "var:提示": "全部送达！绿旗再玩"}}}
+    ]
+  },
+  {
+    "name": "误分不计分，纠正后通关",
+    "every": 5,
+    "steps": [
+      {"ticks": 15},
+      {"key": "right"}, {"ticks": 10},
+      {"expect": {"@stage": {"var:得分": 0}}},
+      {"key": "left"}, {"ticks": 10},
+      {"key": "right"}, {"ticks": 10},
+      {"key": "left"}, {"ticks": 10},
+      {"expect": {"@stage": {"var:得分": 3}}}
+    ]
+  }
+]

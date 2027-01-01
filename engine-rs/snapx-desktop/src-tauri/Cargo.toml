@@ -1,0 +1,18 @@
+[package]
+name = "snapx-desktop"
+version = "0.1.0"
+description = "SnapX Studio Native Desktop Application"
+authors = ["SnapX Team"]
+edition = "2021"
+
+[dependencies]
+snapx-core = { path = "../../snapx-core" }
+snapx-lang = { path = "../../snapx-lang" }
+snapx-runtime = { path = "../../snapx-runtime" }
+snapx-parser = { path = "../../snapx-parser" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+
+[features]
+default = []

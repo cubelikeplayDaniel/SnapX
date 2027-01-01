@@ -1,0 +1,10 @@
+[
+  {"name":"六步送电再重启恢复停电状态","steps":[
+    {"ticks":15},{"expect":{"北辰站":{"costume":"停电"},"@stage":{"visible:var:仪表":true}}},
+    {"key":"up"},{"ticks":10},{"key":"up"},{"ticks":10},
+    {"key":"right"},{"ticks":10},{"key":"right"},{"ticks":10},
+    {"key":"right"},{"ticks":10},{"key":"right"},{"ticks":10},
+    {"expect":{"北辰站":{"costume":"通电"},"@stage":{"var:仪表":"6步 电池已送达","var:步数":6}}},
+    {"flag":true},{"ticks":15},{"expect":{"北辰站":{"costume":"停电"},"@stage":{"var:步数":0,"var:电池":"未取"}}}
+  ]}
+]

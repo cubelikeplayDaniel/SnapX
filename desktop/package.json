@@ -1,0 +1,75 @@
+{
+  "name": "snapx-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@snapx/studio": "file:extension",
+    "@theia/core": "1.78.0",
+    "@theia/editor": "1.78.0",
+    "@theia/file-search": "1.78.0",
+    "@theia/filesystem": "1.78.0",
+    "@theia/markers": "1.78.0",
+    "@theia/messages": "1.78.0",
+    "@theia/monaco": "1.78.0",
+    "@theia/navigator": "1.78.0",
+    "@theia/outline-view": "1.78.0",
+    "@theia/output": "1.78.0",
+    "@theia/preferences": "1.78.0",
+    "@theia/search-in-workspace": "1.78.0",
+    "@theia/toolbar": "1.78.0",
+    "@theia/workspace": "1.78.0",
+    "@vscode/ripgrep-darwin-arm64": "^1.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "@theia/cli": "1.78.0",
+    "prettier": "3.5.3",
+    "typescript": "5.9.3"
+  },
+  "theia": {
+    "target": "browser",
+    "frontend": {
+      "config": {
+        "applicationName": "SnapX",
+        "defaultTheme": {
+          "dark": "dark",
+          "light": "dark"
+        },
+        "defaultLocale": "zh-cn",
+        "preferences": {
+          "editor.fontSize": 15,
+          "files.autoSave": "off",
+          "files.exclude": {
+            "**/.snapx-studio": true
+          },
+          "workspace.preserveWindow": true,
+          "editor.minimap.enabled": true,
+          "editor.tabSize": 4,
+          "security.workspace.trust.enabled": false
+        }
+      }
+    }
+  },
+  "main": "main.cjs",
+  "type": "module",
+  "allowScripts": {
+    "drivelist": true,
+    "keytar": true
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "verify": "node verify.cjs",
+    "test:native": "node test-native.mjs",
+    "verify:images": "node verify-images.cjs",
+    "verify:native": "node verify-native.cjs",
+    "verify:split": "node verify-split.cjs",
+    "verify:corpus": "node verify-corpus.cjs",
+    "verify:usage": "node verify-usage.cjs",
+    "verify:tools": "node verify-tools.cjs",
+    "verify:agent": "node verify-agent.cjs",
+    "verify:mcp-session": "node verify-mcp-session.cjs"
+  }
+}

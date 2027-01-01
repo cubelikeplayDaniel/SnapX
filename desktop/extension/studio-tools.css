@@ -1,0 +1,145 @@
+.sx-tool {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: var(--theia-foreground);
+  font-size: 12px;
+  overflow: hidden;
+}
+.sx-tool button {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.sx-tool button:hover {
+  background: var(--theia-list-hoverBackground);
+}
+.sx-tool button:focus-visible {
+  outline: 1px solid var(--theia-focusBorder);
+  outline-offset: -1px;
+}
+.sx-tool button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.sx-tools-bar {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 6px 8px;
+  flex: none;
+  border-bottom: 1px solid var(--theia-panel-border);
+}
+.sx-tools-bar button,
+.sx-tool .sx-more {
+  padding: 4px 6px;
+  white-space: nowrap;
+  border-radius: 3px;
+}
+.sx-tool [aria-pressed='true'] {
+  background: var(--theia-list-activeSelectionBackground);
+  color: var(--theia-list-activeSelectionForeground);
+}
+.sx-tools-bar input {
+  min-width: 90px;
+  flex: 1 1 145px;
+  width: 100%;
+  height: 25px;
+  box-sizing: border-box;
+  padding: 3px 7px;
+}
+.sx-tool .sx-results {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.sx-tool .sx-hit,
+.sx-tool .sx-more {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 5px 10px;
+}
+.sx-tool .sx-hit span,
+.sx-tool small {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  line-height: 18px;
+}
+.sx-tool .codicon {
+  vertical-align: middle;
+  margin-right: 6px;
+  font: 15px codicon;
+  color: var(--sx-accent, var(--theia-icon-foreground));
+}
+.sx-tool .sx-link {
+  color: var(--theia-textLink-foreground);
+  text-decoration: underline;
+}
+.sx-tool .sx-empty,
+.sx-tool .sx-sample,
+.sx-tool small {
+  font-size: 11px;
+  color: var(--theia-descriptionForeground);
+}
+.sx-empty,
+.sx-tool .sx-sample {
+  padding: 6px 10px;
+}
+.sx-tool table {
+  width: 100%;
+  text-align: left;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+  user-select: text;
+}
+.sx-tool th,
+.sx-tool td {
+  padding: 4px 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  border-bottom: 1px solid var(--theia-panel-border);
+}
+.sx-tool th:first-child {
+  width: 68px;
+}
+.sx-tool th:nth-child(2),
+.sx-tool th:nth-child(3) {
+  width: 19%;
+}
+.sx-tool th {
+  position: sticky;
+  top: 0;
+  background: var(--theia-sideBarSectionHeader-background);
+  font-weight: 500;
+  z-index: 1;
+}
+.sx-tool td:last-child {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--theia-code-font-family, monospace);
+}
+.sx-tool .sx-delta {
+  border-bottom: 1px solid var(--theia-panel-border);
+}
+.sx-tool .sx-delta pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 4px 8px;
+  user-select: text;
+}
+.sx-tool .sx-add {
+  background: var(--theia-diffEditor-insertedTextBackground, #239a6230);
+}
+.sx-tool .sx-remove {
+  background: var(--theia-diffEditor-removedTextBackground, #df63632a);
+}

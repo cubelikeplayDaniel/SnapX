@@ -1,0 +1,13 @@
+[
+  {"name":"饱和、耗尽、补电、复位和重启","steps":[
+    {"ticks":30},{"expect":{"@stage":{"list:曲线":[9,10,3,0],"var:电量":0},"电量 指针":{"x":-170}}},
+    {"key":"space"},{"ticks":30},{"expect":{"@stage":{"record:排程[4].发电":9,"list:曲线":[9,10,3,7]},"电量 指针":{"x":68}}},
+    {"key":"r"},{"ticks":30},{"expect":{"@stage":{"record:排程[4].发电":1,"var:电量":0}}},
+    {"key":"space"},{"ticks":30},{"flag":true},{"ticks":30},{"expect":{"@stage":{"list:曲线":[9,10,3,0]},"电量 指针":{"x":-170}}}
+  ]},
+  {"name":"重复补电和广播重新计算不得累加旧电量","steps":[
+    {"ticks":30},{"key":"space"},{"ticks":30},{"key":"space"},{"ticks":30},
+    {"broadcast":"计算"},{"ticks":30},
+    {"expect":{"@stage":{"list:曲线":[9,10,3,7],"var:电量":7},"电量 指针":{"x":68,"y":0}}}
+  ]}
+]

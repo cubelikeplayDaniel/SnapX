@@ -1,0 +1,39 @@
+{
+  "title": "晨光",
+  "sources": [
+    "舞台.snapx",
+    "信舟.snapx"
+  ],
+  "targets": [
+    {
+      "name": "Stage",
+      "costumes": [
+        {
+          "name": "夜航(西)",
+          "file": "assets/night.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        },
+        {
+          "name": "清晨(东)",
+          "file": "assets/sunrise.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180
+        }
+      ]
+    },
+    {
+      "name": "信舟",
+      "x": -144,
+      "y": -58,
+      "costumes": [
+        {
+          "name": "帆",
+          "file": "assets/boat.svg",
+          "rotationCenterX": 28,
+          "rotationCenterY": 42
+        }
+      ]
+    }
+  ]
+}

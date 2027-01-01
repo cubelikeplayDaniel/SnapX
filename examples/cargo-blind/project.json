@@ -1,0 +1,8 @@
+{
+  "title":"港口分拣",
+  "sources":["main.snapx"],
+  "targets":[
+    {"name":"Stage","costumes":[{"name":"晨港","file":"port.svg","rotationCenterX":240,"rotationCenterY":180}]},
+    {"name":"货箱","costumes":[{"name":"木箱","file":"crate.svg","rotationCenterX":40,"rotationCenterY":36}]}
+  ]
+}

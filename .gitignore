@@ -1,0 +1,9 @@
+node_modules/
+target/
+lib/
+release/
+cache/
+dist/
+*.log
+.DS_Store
+desktop/agent/mcp.bundle.cjs

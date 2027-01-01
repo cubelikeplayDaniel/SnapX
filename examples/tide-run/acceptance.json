@@ -1,0 +1,27 @@
+[
+  {"name":"开局显示计分，左右对称移动后重启","steps":[
+    {"ticks":5},{"expect":{"小艇":{"x":0,"y":-130},"@stage":{"visible:var:分数":true,"visible:var:剩余":true,"visible:var:状态":true,"var:分数":0}}},
+    {"down":"right"},{"ticks":5},{"expect":{"小艇":{"x":20}}},{"up":"right"},{"down":"left"},{"ticks":5},{"up":"left"},
+    {"expect":{"小艇":{"x":0}}},
+    {"flag":true},{"ticks":5},{"expect":{"@stage":{"var:状态":"航行中","var:分数":0,"var:艇位":0}}}
+  ]},
+  {"name":"停在中央只能接到第一枚，结束后重新显示星币","steps":[
+    {"ticks":100},{"expect":{"@stage":{"var:分数":1,"var:剩余":9}}},
+    {"ticks":830},{"expect":{"@stage":{"var:分数":1,"var:剩余":0,"var:状态":"航程结束：1/10"},"星币":{"visible":false}}},
+    {"flag":true},{"ticks":5},{"expect":{"星币":{"visible":true},"@stage":{"var:分数":0,"var:剩余":10}}}
+  ]},
+  {"name":"逐枚跟船，全部接住并锁定最终分数","steps":[
+    {"ticks":100},{"expect":{"@stage":{"var:分数":1}}},
+    {"down":"right"},{"ticks":28},{"up":"right"},{"ticks":63},{"expect":{"@stage":{"var:分数":2}}},
+    {"down":"left"},{"ticks":41},{"up":"left"},{"ticks":50},{"expect":{"@stage":{"var:分数":3}}},
+    {"down":"left"},{"ticks":34},{"up":"left"},{"ticks":57},{"expect":{"@stage":{"var:分数":4}}},
+    {"down":"right"},{"ticks":33},{"up":"right"},{"ticks":58},{"expect":{"@stage":{"var:分数":5}}},
+    {"down":"right"},{"ticks":56},{"up":"right"},{"ticks":35},{"expect":{"@stage":{"var:分数":6}}},
+    {"down":"left"},{"ticks":27},{"up":"left"},{"ticks":64},{"expect":{"@stage":{"var:分数":7}}},
+    {"down":"left"},{"ticks":57},{"up":"left"},{"ticks":34},{"expect":{"@stage":{"var:分数":8}}},
+    {"down":"right"},{"ticks":54},{"up":"right"},{"ticks":37},{"expect":{"@stage":{"var:分数":9}}},
+    {"down":"right"},{"ticks":36},{"up":"right"},{"ticks":55},
+    {"expect":{"@stage":{"var:分数":10,"var:剩余":0,"var:状态":"航程结束：10/10"},"星币":{"visible":false},"小艇":{"x":192}}},
+    {"down":"left"},{"ticks":20},{"expect":{"小艇":{"x":192},"@stage":{"var:分数":10}}}
+  ]}
+]

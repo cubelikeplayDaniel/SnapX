@@ -1,0 +1,8 @@
+{
+    "title": "载重表",
+    "sources": ["舞台.snapx", "游标.snapx"],
+    "targets": [
+        {"name":"Stage","costumes":[{"name":"刻度","file":"刻度.svg","rotationCenterX":240,"rotationCenterY":180}]},
+        {"name":"游标","costumes":[{"name":"箭头","file":"游标.svg","rotationCenterX":12,"rotationCenterY":0}]}
+    ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#64cfe3"/><stop offset="1" stop-color="#ffe1a1"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H480V360H0Z"/>
+<circle cx="367" cy="92" r="63" fill="#fff4c2" opacity=".28"/><circle cx="367" cy="92" r="43" fill="#fff4c2"/>
+<path fill="#71a9ae" d="M0 184L92 110L188 182L259 128L420 207L480 132V250H0Z"/>
+<path fill="#286574" d="M0 152L146 215L240 168L307 205L480 154V250H0Z"/>
+<path fill="#4199a5" d="M0 224H480V360H0Z"/>
+<path stroke="#ffe3a1" stroke-width="4" stroke-linecap="round" d="M320 232h93m-71 12h57m-43 13h23m-57 14h74M47 257h45m54 26h109m-66 14h52"/>
+<text x="240" y="334" font-size="14" fill="white" text-anchor="middle" font-family="sans-serif">SPACE  /  RETURN TO NIGHT</text></svg>

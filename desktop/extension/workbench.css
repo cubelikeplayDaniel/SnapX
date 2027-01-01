@@ -1,0 +1,104 @@
+/* Use Theia's workbench tokens, leaving editor syntax colours and user light/HC themes alone. */
+body.theia-dark #theia-app-shell {
+  --sx-shell: #1b1e2c;
+  --sx-canvas: #1b1f2e;
+  --sx-surface: #24293a;
+  --sx-raised: #30374c;
+  --sx-hairline: #3b425a;
+  --sx-soft: #b0bbd4;
+  --sx-text: #e3e6f1;
+  --sx-accent: #a99bff;
+  --theia-foreground: var(--sx-text);
+  --theia-descriptionForeground: var(--sx-soft);
+  --theia-icon-foreground: #bec7dc;
+  --theia-editor-background: var(--sx-canvas);
+  --theia-minimap-background: var(--sx-canvas);
+  --theia-breadcrumb-background: var(--sx-surface);
+  --theia-breadcrumb-foreground: #b9c6df;
+  --theia-breadcrumb-focusForeground: #fafbff;
+  --theia-editorWidget-background: var(--sx-surface);
+  --theia-tab-unfocusedActiveBackground: var(--sx-surface);
+  --theia-tab-unfocusedActiveForeground: #dae2f5;
+  --theia-editorGroupHeader-tabsBackground: var(--sx-shell);
+  --theia-editorGroupHeader-tabsBorder: var(--sx-hairline);
+  --theia-editorGroup-border: var(--sx-hairline);
+  --theia-tab-border: var(--sx-hairline);
+  --theia-tab-activeBackground: var(--sx-raised);
+  --theia-tab-activeForeground: #f1efff;
+  --theia-tab-inactiveForeground: var(--sx-soft);
+  --theia-tab-inactiveBackground: var(--sx-shell);
+  --theia-tab-unfocusedInactiveForeground: #a7b1cd;
+  --theia-tab-activeBorderTop: var(--sx-accent);
+  --theia-focusBorder: var(--sx-accent);
+  --theia-activityBar-background: var(--sx-shell);
+  --theia-activityBar-activeBorder: var(--sx-accent);
+  --theia-activityBar-foreground: #d4cfff;
+  --theia-activityBar-inactiveForeground: #a6b2cd;
+  --theia-activityBar-border: var(--sx-hairline);
+  --theia-sideBar-background: var(--sx-surface);
+  --theia-sideBar-foreground: #d4ddf1;
+  --theia-sideBarTitle-foreground: #d4ddf1;
+  --theia-sideBar-border: var(--sx-hairline);
+  --theia-sideBarSectionHeader-background: var(--sx-raised);
+  --theia-panel-background: var(--sx-canvas);
+  --theia-panel-border: var(--sx-hairline);
+  --theia-list-hoverBackground: #30364a;
+  --theia-list-activeSelectionBackground: #454066;
+  --theia-list-inactiveSelectionBackground: #363b52;
+  --theia-list-focusBackground: #454066;
+  --theia-input-background: #1c2030;
+  --theia-input-foreground: #e1e6f7;
+  --theia-input-border: #434c69;
+  --theia-button-background: #7359d6;
+  --theia-button-hoverBackground: #876df1;
+  --theia-toolbar-hoverBackground: #414765;
+  --theia-textLink-foreground: #b3acff;
+  --theia-statusBar-background: #1c2030;
+  --theia-statusBar-foreground: #cfd8ed;
+  --theia-statusBar-border: var(--sx-hairline);
+  --theia-statusBar-noFolderBackground: var(--sx-shell);
+  --theia-statusBarItem-remoteBackground: #514196;
+  --theia-statusBarItem-prominentBackground: #383355;
+}
+.theia-dark #theia-app-shell .theia-app-main .lm-TabBar-tab.lm-mod-current {
+  background: var(--sx-surface);
+  box-shadow: inset 0 2px var(--sx-accent);
+  color: #f1efff;
+}
+.theia-dark #theia-app-shell .theia-app-sides .lm-mod-current {
+  background: #3d3861;
+  color: #e0dbff;
+}
+.theia-dark #theia-app-shell .monaco-editor,
+.theia-dark #theia-app-shell .monaco-editor .monaco-editor-background,
+.theia-dark #theia-app-shell .monaco-editor .margin {
+  background-color: var(--sx-canvas);
+}
+.theia-dark #theia-statusBar {
+  border-top: 1px solid #38405c;
+}
+
+.theia-dark #theia-app-shell .theia-app-main .lm-TabBar-tab .codicon-extensions::before {
+  color: #83bbff;
+}
+.theia-dark #theia-app-shell .theia-app-main .lm-TabBar-tab .codicon-paintcan::before {
+  color: #c4a4ff;
+}
+.theia-dark #theia-app-shell .theia-app-main .lm-TabBar-tab .codicon-unmute::before {
+  color: #f2a0c8;
+}
+.theia-dark #theia-app-shell .theia-app-main .lm-TabBar-tab .codicon-file::before {
+  color: #ac9dff;
+}
+.theia-dark #theia-app-shell .theia-app-sides .lm-TabBar-tab.lm-mod-current {
+  box-shadow: inset 3px 0 #aa99ff;
+}
+.theia-dark #theia-app-shell .monaco-breadcrumbs,
+.theia-dark #theia-app-shell .theia-breadcrumbs {
+  background: var(--sx-surface);
+}
+
+.theia-dark #theia-app-shell .monaco-editor .minimap,
+.theia-dark #theia-app-shell .monaco-editor .minimap canvas {
+  background-color: var(--sx-canvas);
+}

@@ -1,0 +1,546 @@
+.sx-park[hidden] {
+  display: none !important;
+}
+.sx-scratch,
+.sx-host,
+.sx-slot,
+.sx-component {
+  min-width: 0;
+  min-height: 0;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sx-host,
+.sx-slot,
+.sx-component {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+}
+.sx-scratch {
+  background: var(--theia-editor-background);
+  color: var(--theia-foreground);
+  outline: none;
+}
+.sx-host,
+.sx-project-root {
+  --ui-primary: #252a3c;
+  --ui-secondary: #2b3247;
+  --ui-tertiary: #424964;
+  --ui-white: #2b3247;
+  --ui-black-transparent: #505c78;
+  --text-primary: #ebefff;
+  --input-background: #212638;
+  --assets-background: #22273b;
+  --looks-secondary: #8065eb;
+  --looks-secondary-dark: #644ec7;
+  --looks-transparent: #9f94ff3d;
+  --looks-light-transparent: #a597ff22;
+  --motion-primary: #7b6cf6;
+  --motion-tertiary: #6353c6;
+  --extensions-primary: #8368ee;
+  --extensions-tertiary: #504590;
+  --extensions-transparent: #8d7cde44;
+  font:
+    13px system-ui,
+    sans-serif;
+}
+.sx-project-root {
+  position: relative;
+  z-index: 1000;
+}
+.sx-viewbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  gap: 4px;
+  height: 31px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--theia-sideBar-background);
+  border-bottom: 1px solid var(--theia-panel-border);
+}
+.sx-viewbar button.codicon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 5px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 5px;
+  background: transparent;
+  color: var(--theia-descriptionForeground);
+  border: 0;
+  border-radius: 4px;
+  white-space: nowrap;
+  cursor: pointer;
+  font:
+    12px system-ui,
+    sans-serif;
+}
+.sx-viewbar button.codicon::before {
+  font: 15px codicon;
+}
+.sx-viewbar button:hover,
+.sx-viewbar button[aria-expanded='true'] {
+  background: var(--theia-toolbar-hoverBackground);
+  color: var(--theia-textLink-foreground);
+}
+.sx-viewbar button:focus-visible {
+  outline: 1px solid var(--theia-focusBorder);
+}
+.sx-label,
+.sx-state {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 12px;
+}
+.sx-label {
+  margin-left: 5px;
+  color: var(--theia-foreground);
+}
+.sx-state {
+  padding: 0 5px;
+  color: #e7bc78;
+  margin-right: auto;
+  max-width: 45%;
+}
+.sx-synced {
+  color: #80dfc4;
+}
+.sx-state:not(:empty)::before {
+  content: '';
+  display: inline-block;
+  vertical-align: 2px;
+  width: 5px;
+  height: 5px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.sx-host[data-notice]::after {
+  content: attr(data-notice);
+  position: absolute;
+  inset: 32px 0 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1rem;
+  background: var(--theia-editor-background);
+  color: var(--theia-descriptionForeground);
+  z-index: 9;
+}
+.sx-stage[data-notice]::after {
+  top: 0;
+}
+.sx-scratch .sx-sound-unavailable {
+  padding: 12px;
+}
+.sx-host [class*='gui_blocks-wrapper'] {
+  flex: 1;
+  position: relative;
+  height: 100%;
+}
+.sx-host [class*='gui_watermark'],
+.sx-host [class*='gui_extension-button-container'] {
+  display: none;
+}
+.sx-blocks .blocklyMainBackground {
+  fill: transparent !important;
+  stroke: none !important;
+}
+.sx-blocks .blocklySvg {
+  background-color: #22283a !important;
+  background-image: radial-gradient(#404960 0.85px, transparent 1px) !important;
+  background-size: 22px 22px !important;
+}
+.sx-blocks .blocklyZoom image {
+  opacity: 0.8;
+  filter: none !important;
+}
+.sx-blocks .blocklyZoom image:hover {
+  opacity: 1;
+}
+:is(.sx-library, .sx-blocks) .blocklyText {
+  font-family: system-ui, sans-serif !important;
+}
+/* Shade just the field, not its white label, the host block or colour swatches.
+   Scratch mounts the active editor and menu outside the workspace SVG. */
+:is(.sx-library, .sx-blocks, .blocklyBlockDragSurface, .blocklyWidgetDiv, .blocklyDropDownDiv) {
+  --sx-field-shade: rgb(0 0 0 / 25%);
+}
+:is(.sx-library, .sx-blocks, .blocklyBlockDragSurface) [data-shapes] .blocklyText {
+  fill: #fff !important;
+}
+:is(.sx-library, .sx-blocks, .blocklyBlockDragSurface) [data-shapes]
+  > g:is([data-argument-type~='text'], [data-argument-type~='dropdown'], [data-argument-type~='variable'])
+  > :is(.blocklyPath, rect) {
+  fill: var(--sx-field-shade) !important;
+}
+.blocklyWidgetDiv.fieldTextInput .blocklyHtmlInput,
+.blocklyDropDownDiv:has(.goog-menu),
+.blocklyDropDownDiv:has(.goog-menu) > .blocklyDropDownArrow {
+  background-image: linear-gradient(var(--sx-field-shade), var(--sx-field-shade));
+}
+:is(.sx-library, .sx-blocks, .blocklyBlockDragSurface) g[data-argument-type~='text'] > rect:not([stroke]) {
+  stroke: rgb(0 0 0 / 20%);
+}
+:is(.sx-library, .sx-blocks) .blocklyScrollbarHandle {
+  fill: #545e79 !important;
+}
+:is(.sx-library, .sx-blocks) .blocklyScrollbarHandle:hover {
+  fill: #7886a9 !important;
+}
+.sx-stage {
+  --sx-zoom: 0.8;
+  --sx-height: 338px;
+  background: var(--theia-sideBar-background);
+  padding: 0 9px 9px;
+  gap: 7px;
+}
+#stage-view {
+  flex: none;
+  height: var(--sx-height);
+  align-items: center;
+}
+.sx-stage .sx-component {
+  zoom: var(--sx-zoom);
+  min-width: 480px;
+  align-items: center;
+}
+.sx-stage #stage-view .sx-component {
+  zoom: var(--sx-stage-zoom, var(--sx-zoom));
+  min-width: var(--sx-stage-width, 480px);
+}
+.sx-stage #roles-view .sx-component > div {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+}
+/* react-contextmenu positions its fixed menu using viewport clientX/clientY.
+   Keep the role-list coordinate space unscaled so right-click menus stay by
+   the thumbnail instead of inheriting the stage sidebar's 0.8 zoom. */
+.sx-stage #roles-view {
+  min-width: 0;
+  width: 100%;
+}
+.sx-stage #roles-view > .sx-component {
+  zoom: 1;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+.sx-stage #stage-view canvas {
+  background: white;
+}
+.sx-stage #stage-view [class*='stage_stage_'] {
+  border-radius: 7px;
+  border-color: #505b78;
+}
+.sx-stage [class*='stage-header_stage-button_'],
+.sx-stage [class*='toggle-buttons_button_'] {
+  border-color: #444d68;
+}
+.sx-stage #roles-view [class*='sprite-selector_sprite-selector_'] {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  flex: 1 1 0;
+  overflow: hidden;
+}
+.sx-stage #roles-view [class*='sprite-selector_scroll-wrapper_'] {
+  flex: 1 1 0;
+  height: auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.sx-stage #roles-view [class*='sprite-selector_items-wrapper_'] {
+  padding-bottom: 4.5rem;
+}
+.sx-stage #roles-view [class*='sprite-info_sprite-info_'] {
+  flex: none;
+  min-width: 0;
+  padding: 7px 8px;
+  box-sizing: border-box;
+  background: #343b53;
+  border-color: #434d68;
+}
+.sx-stage #roles-view [class*='target-pane_target-pane_'] {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.sx-stage #roles-view [class*='sprite-info_sprite-input_'] {
+  flex: 1 1 3.5rem;
+  width: auto;
+  min-width: 0;
+  max-width: 6.5rem;
+}
+.sx-stage #roles-view [class*='stage-selector_stage-selector_'] {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.sx-stage #roles-view [class*='input_input-small_'] {
+  width: 3.1rem;
+  min-width: 2.2rem;
+  box-sizing: border-box;
+}
+.sx-stage #roles-view [class*='sprite-info_row_'] {
+  gap: 4px 6px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  min-width: 0;
+}
+.sx-stage #roles-view [class*='sprite-info_larger-input_'] input {
+  width: 3.1rem;
+  min-width: 2.2rem;
+  box-sizing: border-box;
+}
+.sx-stage #roles-view [class*='sprite-info_label_'],
+.sx-stage #roles-view [class*='label_input-label'] {
+  white-space: nowrap;
+  flex: none;
+  margin-right: 4px;
+}
+.sx-stage #roles-view [class*='label_input-group_'] {
+  min-width: 0;
+  max-width: 100%;
+}
+.sx-stage #roles-view [class*='stage-selector-wrapper'] {
+  flex: 0 0 68px;
+  min-width: 64px;
+}
+.sx-stage #roles-view [class*='sprite-info_group_'] {
+  min-width: 0;
+  max-width: 100%;
+  flex-shrink: 1;
+}
+.sx-stage #roles-view [class*='sprite-info_row-primary_'] > [class*='sprite-info_group_']:first-child {
+  flex: 1 1 6.5rem;
+}
+.sx-stage #roles-view [class*='sprite-info_row-primary_'] > [class*='sprite-info_group_']:first-child > label {
+  display: flex;
+  width: 100%;
+}
+.sx-stage #roles-view [class*='sprite-info_sprite-info_'] input {
+  min-width: 0;
+  padding: 0 0.4rem;
+}
+.sx-stage #roles-view [class*='sprite-info_icon-wrapper_'] {
+  flex: none;
+  padding: 3px;
+  width: 20px;
+  height: 20px;
+}
+.sx-stage #roles-view [class*='sprite-selector_sprite-selector_'],
+.sx-stage #roles-view [class*='stage-selector_stage-selector_'] {
+  background: #2b3145;
+  border-radius: 7px;
+  border-color: #3c4561;
+}
+.sx-stage #roles-view [class*='stage-selector_header_'] {
+  background: #343b53;
+}
+.sx-stage #roles-view input {
+  background: #202538;
+  color: #edf3ff;
+  border-color: #47516e;
+  height: 29px;
+  border-radius: 16px;
+}
+.sx-stage #roles-view input:focus {
+  border-color: #9d92ff;
+}
+.sx-stage #roles-view [class*='sprite-selector-item_is-selected_'] {
+  border-color: #ad99ff;
+  box-shadow: none;
+}
+.sx-stage #roles-view [class*='action-menu_main-button_'] {
+  box-shadow: 0 0 0 3px #a198ff38;
+}
+
+/* The Scratch page wrapper holds modal roots, not the editor. Its transparent
+   viewport must never intercept pointer events destined for Theia's widgets. */
+.sx-project-root,
+.sx-project-root [class*='gui_page-wrapper_'] {
+  pointer-events: none;
+}
+.sx-project-root [class*='gui_page-wrapper_'] > *,
+.sx-project-root [role='dialog'],
+.sx-project-root [class*='modal_overlay_'] {
+  pointer-events: auto;
+}
+
+.sx-blocks .blocklyBlockDragSurface {
+  position: fixed !important;
+  pointer-events: none;
+  z-index: 1100;
+}
+.sx-library.injectionDiv {
+  overflow: hidden !important;
+}
+
+.sx-stage #stage-view [class*='stage_stage_'] {
+  box-shadow: 0 0 0 5px #313950;
+}
+.sx-stage #roles-view [class*='sprite-selector-item_sprite-image-outer_'] {
+  background: #3b435d;
+}
+.sx-stage #roles-view [class*='sprite-info_sprite-info_'] {
+  font-size: 13px;
+}
+.sx-stage #roles-view [class*='sprite-info_'] input {
+  font:
+    500 13px/1.3 system-ui,
+    sans-serif;
+}
+.sx-stage #roles-view [class*='sprite-info_label'] {
+  font-size: 13px;
+}
+.sx-stage #roles-view [class*='sprite-selector-item_sprite-name_'] {
+  font-size: 13px;
+}
+.sx-stage #roles-view [class*='action-menu_main-button_'] {
+  background: #8065eb;
+}
+.sx-stage #roles-view [class*='action-menu_main-button_']:hover {
+  background: #957fff;
+}
+.sx-viewbar .codicon-paintcan::before {
+  color: #c4a4ff;
+}
+.sx-viewbar .codicon-unmute::before {
+  color: #f2a0c8;
+}
+.sx-viewbar .codicon-device-camera-video::before {
+  color: #83bbff;
+}
+.sx-viewbar button.codicon[aria-expanded='true'] {
+  color: #d2caff;
+  background: #48416d;
+}
+.sx-viewbar {
+  height: 33px;
+}
+.sx-stage #stage-view {
+  padding-bottom: 6px;
+}
+
+.sx-state{border:none;background:none;font-family:inherit;text-align:left;opacity:1;}
+.sx-state:enabled {cursor:pointer; color:#ffe09a;text-decoration:underline;text-underline-offset:3px;}
+.sx-review {width:min(720px,85vw); padding:20px; border:1px solid var(--theia-widget-border,#57607a);border-radius:8px;background:var(--theia-editorWidget-background);color:var(--theia-foreground);box-shadow:0 16px 42px #090e2040;}
+.sx-review::backdrop {background:#090e207a;}
+.sx-review h3 {margin:0;font-size:15px;}
+.sx-review p {margin:9px 0 16px;color:var(--theia-descriptionForeground);}
+.sx-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.sx-choice{display:flex;flex-direction:column;gap:8px;}
+.sx-choice pre{flex:1;overflow:auto;max-height:45vh;background:var(--theia-editor-background);padding:12px 10px; margin:0;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;}
+.sx-review button{cursor:pointer;padding:5px 12px;}
+.sx-cancel{background:transparent;color:inherit;margin:14px 0 0 auto;display:block;border:1px solid var(--theia-descriptionForeground);border-radius:3px;}
+
+.sx-state:enabled{flex-shrink:0;max-width:none;}
+.sx-viewbar:has(.sx-state:enabled) .sx-label{min-width:0;}
+
+.sx-text-ruler { position: fixed; left: -10000px; top: 0; visibility: hidden; width: 1px; height: 1px; pointer-events: none; }
+
+/* The Paint toolbar has an intrinsic minimum width. Only scale its own portal. */
+#view-2 { overflow: auto; }
+#view-2 .sx-component {
+  zoom: var(--sx-paint-fit, 1);
+  min-width: 726px;
+  min-height: 352px;
+  overflow: visible;
+}
+#view-2 [class*='asset-panel_wrapper'],
+#view-2 [class*='asset-panel_detail-area'],
+#view-2 [class*='paint-editor_editor-container_'],
+#view-2 [class*='paint-editor_top-align-row_'] {
+  box-sizing: border-box;
+  min-height: 0;
+  min-width: 0;
+}
+#view-2 [class*='selector_wrapper_'] { flex: 0 0 94px; width: 94px; min-width: 0; }
+#view-2 [class*='paint-editor_editor-container_'] { padding: 8px; }
+#view-2 [class*='paint-editor_editor-container-top_'] { flex: none; padding-bottom: 4px; }
+#view-2 [class*='paint-editor_top-align-row_'] { flex: 1; padding-top: 8px; }
+#view-2 [class*='paint-editor_row_'] { white-space: nowrap; }
+#view-2 [class*='labeled-icon-button_mod-edit-field_'] { min-width: 36px; padding: 3px; }
+#view-2 [class*='paint-editor_mode-selector_'] { flex: 0 0 88px; gap: 2px; }
+#view-2 [class*='paint-editor_mode-selector_'] > * { box-sizing: border-box; width: 40px; height: 40px; margin: 0; }
+#view-2 [class*='paint-editor_controls-container_'] { min-width: 0; min-height: 0; margin-right: 0; }
+#view-2 [class*='paint-editor_canvas-container_'] { min-height: 0; min-width: 0; box-sizing: border-box; }
+#view-2 [class*='paint-editor_canvas-controls_'] { flex-shrink: 0; min-height: 36px; gap: 6px; flex-wrap: nowrap; }
+#view-2 [class*='paint-editor_bitmap-button_'] { flex-shrink: 0; white-space: nowrap; }
+#view-2 [class*='paint-editor_zoom-controls_'] { flex-shrink: 0; }
+
+/* Sound tools have a wider intrinsic toolbar than a narrow editor group. Keep
+   that canvas horizontally reachable instead of letting Theia's flex child
+   clip its right-hand controls. */
+#view-3 {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#view-3 > .sx-component {
+  flex: none;
+  min-width: 100%;
+  width: max-content;
+  min-height: 100%;
+}
+#view-3 > .sx-component[data-empty-sounds='true'] {
+  width: 100%;
+  min-width: 0;
+}
+#view-3 [class*='asset-panel_detail-area_'] {
+  position: relative;
+  min-width: 0;
+}
+#view-3 .sx-sound-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--theia-descriptionForeground);
+  font-size: 13px;
+  line-height: 1.6;
+  pointer-events: none;
+}
+
+/* Scratch's sound-library tags wrap to a second row at narrow widths, but the
+   upstream fixed-height wrapper clips that row. Keep every category reachable. */
+.sx-project-root [class*='modal_overlay_'] {
+  position: fixed;
+  inset: 0;
+  z-index: 20000;
+}
+.sx-project-root:has([class*='modal_overlay_']) {
+  z-index: 20000;
+}
+.sx-project-root:has([class*="stage-wrapper_full-screen_"]) {
+  z-index: 20000;
+}
+.sx-project-root [class*='tag-wrapper_'] {
+  height: auto;
+  max-height: 7rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  align-content: flex-start;
+}
+.sx-project-root [class*='filter-bar_'] {
+  height: auto;
+  min-height: 3.5rem;
+  align-items: flex-start;
+}

@@ -1,0 +1,9 @@
+[
+  {"name":"点亮三灯抵岸后重开","steps":[
+    {"ticks":15},{"expect":{"@stage":{"list:灯态":[1,0,1],"visible:var:步数":true}}},
+    {"key":"space"},{"ticks":10},{"key":"right"},{"ticks":10},{"key":"space"},{"ticks":10},
+    {"key":"right"},{"ticks":10},{"key":"space"},{"ticks":10},
+    {"expect":{"渡舟":{"costume":"抵岸","x":0},"@stage":{"list:灯态":[1,1,1],"var:胜利":1}}},
+    {"flag":true},{"ticks":15},{"expect":{"渡舟":{"costume":"寻灯"},"@stage":{"var:胜利":0,"var:步数":0,"list:灯态":[1,0,1]}}}
+  ]}
+]
